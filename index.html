@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Camara mi buen</title>
+</head>
+<body>
+
+    <h1>Bienvenido al experimento</h1>
+    <p>Todo el que entre se encontrara atrapado por el resto de la clase</p>
+
+    <h2> Sección desplegable</h2>
+    <details>
+        <summary>Cual quieres?</summary>
+        <p>Este texto aparece y desaparece usando solo HTML.</p>
+    </details>
+
+    <h2> Mini encuesta</h2>
+    <p>¿Qué te parece esta página?</p>
+
+    <form>
+        <label><input type="radio" name="opinion"> Está genial</label><br>
+        <label><input type="radio" name="opinion"> Muy interactiva</label><br>
+        <label><input type="radio" name="opinion"> Sorprendente para ser solo HTML</label>
+    </form>
+
+    <h2> Progreso</h2>
+    <p>Tu nivel de exploración:</p>
+    <progress value="40" max="100"></progress>
+
+    <h2> Nivel de diversión</h2>
+    <meter value="0.7" min="0" max="1">70%</meter>
+
+    <h2> Reproductor de audio</h2>
+    <audio controls>
+        <source src="tu_audio.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <h2> Video</h2>
+    <video controls width="300">
+        <source src="tu_video.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+    </video>
+
+    <h2> Formulario</h2>
+    <form>
+        <label>Tu nombre: <input type="text"></label><br><br>
+        <label>¿Quieres recibir noticias?
+            <input type="checkbox">
+        </label><br><br>
+        <button>Enviar</button>
+    </form>
+
+</body>
+</html>
